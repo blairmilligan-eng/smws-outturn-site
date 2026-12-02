@@ -10,25 +10,18 @@ An SMWS code like 4.403 means distillery 4 (before the dot) and cask 403 (after 
 
 ## Current Outturn
 
-- 19.116 "Home for a Christmas Sherry" - Glen Garioch (Highland) - https://smws.com/home-for-a-christmas-sherry/
 - The long and winding roads pair (multi-bottle bundle) - https://smws.com/the-long-and-winding-roads-pair/
 - 3.368 "Interstellar cough syrup" - Bowmore (Islay) - https://smws.com/interstellar-cough-syrup/
 - 4.405 "McLaren's first XV" - Highland Park (Islands) - https://smws.com/mclaren-s-first-xv/
-- 11.72 "Sugar-coated nostalgia" - Tomatin (Highland) - https://smws.com/sugar-coated-nostalgia/
 - 18.88 "Essence of elegance" - Inchgower (Speyside) - https://smws.com/essence-of-elegance/
 - 19.114 "Submit to the fruit" - Glen Garioch (Highland) - https://smws.com/submit-to-the-fruit/
 - 28.121 "Herbaceous ploom" - Tullibardine (Highland) - https://smws.com/herbaceous-ploom/
-- 35.419 "Southern European comfort" - Glen Moray (Speyside) - https://smws.com/southern-european-comfort/
-- 46.158 "Jamplification" - Glenlossie (Speyside) - https://smws.com/jamplification/
 - 53.538 "Set your watch to Islay time" - Caol Ila (Islay) - https://smws.com/set-your-watch-to-islay-time/
 - 59.99 "Moroccan mint tea" - Teaninich (Highland) - https://smws.com/moroccan-mint-tea/
 - 63.122 "Goldilocks' beach bag" - Glentauchers (Speyside) - https://smws.com/goldilocks-beach-bag/
-- 64.176 "Vive la effervescent revolution" - Mannochmore (Speyside) - https://smws.com/vive-la-effervescent-revolution/
-- 66.262 "Lochside glacier" - Ardmore (Highland) - https://smws.com/lochside-glacier/
 - 73.178 "Zingy fizzy" - Aultmore (Speyside) - https://smws.com/zingy-fizzy/
 - 79.18 "Precocious sophistication" - Deanston (Highland) - https://smws.com/precocious-sophistication/
 - 80.71 "The plot thickens" - Glen Spey (Speyside) - https://smws.com/the-plot-thickens/
-- 85.113 "Blue blazer brunch" - Glen Elgin (Speyside) - https://smws.com/blue-blazer-brunch/
 - 88.35 "Café Bombon" - Speyburn (Speyside) - https://smws.com/cafe-bombon/
 - 95.118 "Odontal Dionysian dancing" - Auchroisk (Speyside) - https://smws.com/odontal-dionysian-dancing/
 - 100.55 "Daiquiri baba" - Strathmill (Speyside) - https://smws.com/daiquiri-baba/
@@ -39,7 +32,6 @@ An SMWS code like 4.403 means distillery 4 (before the dot) and cask 403 (after 
 - 115.43 "Chamois the sherry!" - Knockdhu (AnCnoc) (Speyside) - https://smws.com/chamois-the-sherry/
 - 121.129 "Lushly layered" - Isle of Arran (Islands) - https://smws.com/lushly-layered/
 - 135.84 "Rugby boys in the Bahamas" - Loch Lomond (Highland) - https://smws.com/rugby-boys-in-the-bahamas/
-- 168.11 "A succulent Chinese meal" - InchDairnie Distillery (KinGlassie) (Lowland) - https://smws.com/a-succulent-chinese-meal/
 - Batch 45 "Twist & Stout" - unknown distillery - https://smws.com/twist-stout/
 
 ## Every SMWS code -> distillery (with page URLs)
