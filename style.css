@@ -137,6 +137,7 @@ a.wiki::after{content:" \2197";font-size:.8em;opacity:.6;}
  border:1.5px solid #b8892e;color:#1f2a44;font-family:var(--cond);text-transform:uppercase;letter-spacing:.6px;
  font-size:11px;font-weight:600;padding:3px 8px 3px 6px;border-radius:2px;}
 .pickbadge svg,.pickline svg,.tstar svg{width:14px;height:14px;flex:none;}
+.imglink{display:block;}
 .card.pick{box-shadow:0 0 0 2px #b8892e;}
 .pickline{border-left:4px solid #b8892e;padding:12px 18px;margin:0 0 22px;background:#fffaf0;
  font-family:var(--serif);font-size:15.5px;line-height:1.6;}
