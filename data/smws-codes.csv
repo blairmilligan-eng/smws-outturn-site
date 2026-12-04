@@ -18,7 +18,7 @@ code,distillery,region,location,country,owner,status,founded,closed,wikipedia,wi
 17,Scapa,Islands,Orkney Islands,United Kingdom,Pernod Ricard,operational,1885,,https://en.wikipedia.org/wiki/Scapa_distillery,Q982716,confirmed,2026-08-17
 18,Inchgower,Speyside,Moray,United Kingdom,,operational,1871,,https://en.wikipedia.org/wiki/Inchgower_distillery,Q982658,confirmed,2026-08-17
 19,Glen Garioch,Highland,Aberdeenshire,United Kingdom,,operational,1797,,https://en.wikipedia.org/wiki/Glen_Garioch_distillery,Q982670,confirmed,2026-08-17
-20,Inverleven,Lowland,Scotland,United Kingdom,,closed,1938,1991,https://en.wikipedia.org/wiki/Inverleven_distillery,Q1671712,confirmed,2026-08-17
+20,Inverleven,Lowland,"Dumbarton, West Dunbartonshire",United Kingdom,,closed,1938,1991,https://en.wikipedia.org/wiki/Inverleven_distillery,Q1671712,confirmed,2026-08-17
 21,Glenglassaugh,Highland,Aberdeenshire,United Kingdom,,operational,1874,,https://en.wikipedia.org/wiki/Glenglassaugh_distillery,Q1530998,confirmed,2026-08-17
 22,Glenkinchie,Lowland,East Lothian,United Kingdom,,operational,1825,,https://en.wikipedia.org/wiki/Glenkinchie_distillery,Q982834,confirmed,2026-08-17
 23,Bruichladdich,Islay,Argyll and Bute,United Kingdom,,operational,1881,,https://en.wikipedia.org/wiki/Bruichladdich_distillery,Q51908,confirmed,2026-08-17
@@ -55,7 +55,7 @@ code,distillery,region,location,country,owner,status,founded,closed,wikipedia,wi
 54,Aberlour,Speyside,Moray,United Kingdom,Pernod Ricard,operational,1826,,https://en.wikipedia.org/wiki/Aberlour_distillery,Q319639,confirmed,2026-08-17
 55,Royal Brackla,Highland,Highland,United Kingdom,Bacardi,operational,1812,,https://en.wikipedia.org/wiki/Royal_Brackla_distillery,Q448423,confirmed,2026-08-17
 56,Coleburn,Speyside,Moray,United Kingdom,,closed,1897,1985,https://en.wikipedia.org/wiki/Coleburn_distillery,Q1108023,confirmed,2026-08-17
-57,Glen Mhor,Highland,,,,closed,1892,1983,https://en.wikipedia.org/wiki/Glen_Mhor_distillery,Q131160796,confirmed,2026-08-17
+57,Glen Mhor,Highland,"Inverness, Highland",,,closed,1892,1983,https://en.wikipedia.org/wiki/Glen_Mhor_distillery,Q131160796,confirmed,2026-08-17
 58,Strathisla,Speyside,Moray,United Kingdom,Pernod Ricard,operational,1786,,https://en.wikipedia.org/wiki/Strathisla_distillery,Q983051,confirmed,2026-08-17
 59,Teaninich,Highland,Highland,United Kingdom,,operational,1817,,https://en.wikipedia.org/wiki/Teaninich_distillery,Q3516728,confirmed,2026-08-17
 60,Aberfeldy,Highland,Perth and Kinross,United Kingdom,Bacardi,operational,1896,,https://en.wikipedia.org/wiki/Aberfeldy_distillery,Q319559,confirmed,2026-08-17
@@ -84,7 +84,7 @@ code,distillery,region,location,country,owner,status,founded,closed,wikipedia,wi
 83,Convalmore,Speyside,Moray,United Kingdom,,closed,1893,1985,https://en.wikipedia.org/wiki/Convalmore_distillery,Q1129333,confirmed,2026-08-17
 84,Glendullan,Speyside,Moray,United Kingdom,,operational,1897,,https://en.wikipedia.org/wiki/Glendullan_distillery,Q283103,confirmed,2026-08-17
 85,Glen Elgin,Speyside,Moray,United Kingdom,,operational,1898,,https://en.wikipedia.org/wiki/Glen_Elgin_distillery,Q138037,confirmed,2026-08-17
-86,Glenesk,Highland,,,,closed,,1985,https://en.wikipedia.org/wiki/Glenesk_distillery,Q124328383,confirmed,2026-08-17
+86,Glenesk,Highland,"Montrose, Angus",,,closed,,1985,https://en.wikipedia.org/wiki/Glenesk_distillery,Q124328383,confirmed,2026-08-17
 87,Millburn,Highland,Highland,United Kingdom,,closed,1805,1985,https://en.wikipedia.org/wiki/Millburn_distillery,Q6858656,confirmed,2026-08-17
 88,Speyburn,Speyside,Moray,United Kingdom,Inver House Distillers,operational,1897,,https://en.wikipedia.org/wiki/Speyburn_distillery,Q982655,confirmed,2026-08-17
 89,Tomintoul,Speyside,Moray,United Kingdom,,operational,1964,,https://en.wikipedia.org/wiki/Tomintoul_distillery,Q2440708,confirmed,2026-08-17
@@ -95,8 +95,8 @@ code,distillery,region,location,country,owner,status,founded,closed,wikipedia,wi
 94,Fettercairn,Highland,Aberdeenshire,United Kingdom,Emperador Inc.,operational,1824,,https://en.wikipedia.org/wiki/Fettercairn_distillery,Q967985,confirmed,2026-08-17
 95,Auchroisk,Speyside,Moray,United Kingdom,,operational,1974,,https://en.wikipedia.org/wiki/Auchroisk_distillery,Q758618,confirmed,2026-08-17
 96,GlenDronach,Highland,Aberdeenshire,United Kingdom,,operational,1826,,https://en.wikipedia.org/wiki/Glendronach_distillery,Q240163,confirmed,2026-08-17
-97,Littlemill,Lowland,Scotland,United Kingdom,,closed,1772,1994,https://en.wikipedia.org/wiki/Littlemill_distillery,Q1034033,confirmed,2026-08-17
-98,Inverleven,Lowland,Scotland,United Kingdom,,closed,1938,1991,https://en.wikipedia.org/wiki/Inverleven_distillery,Q1671712,confirmed,2026-08-17
+97,Littlemill,Lowland,"Bowling, West Dunbartonshire",United Kingdom,,closed,1772,1994,https://en.wikipedia.org/wiki/Littlemill_distillery,Q1034033,confirmed,2026-08-17
+98,Inverleven,Lowland,"Dumbarton, West Dunbartonshire",United Kingdom,,closed,1938,1991,https://en.wikipedia.org/wiki/Inverleven_distillery,Q1671712,confirmed,2026-08-17
 99,Glenugie,Highland,Aberdeenshire,United Kingdom,,closed,1831,1983,https://en.wikipedia.org/wiki/Glenugie_distillery,Q668828,confirmed,2026-08-17
 100,Strathmill,Speyside,Moray,United Kingdom,,operational,1891,,https://en.wikipedia.org/wiki/Strathmill_distillery,Q473301,confirmed,2026-08-17
 101,Knockando,Speyside,Moray,United Kingdom,Diageo,operational,1898,,https://en.wikipedia.org/wiki/Knockando_distillery,Q982812,confirmed,2026-08-17
@@ -109,7 +109,7 @@ code,distillery,region,location,country,owner,status,founded,closed,wikipedia,wi
 108,Allt-a-Bhainne,Speyside,Moray,United Kingdom,,operational,1975,,https://en.wikipedia.org/wiki/Allt-A-Bhainne_distillery,Q280576,confirmed,2026-08-17
 109,Miltonduff (Mosstowie),Speyside,Moray,United Kingdom,,operational,1824,,https://en.wikipedia.org/wiki/Miltonduff_distillery,Q1526981,confirmed,2026-08-17
 110,Oban,Highland,Argyll and Bute,United Kingdom,Diageo,operational,1794,,https://en.wikipedia.org/wiki/Oban_distillery,Q982708,confirmed,2026-08-17
-111,Lagavulin,Islay,,United Kingdom of Great Britain and Ireland,Diageo,operational,1816,,https://en.wikipedia.org/wiki/Lagavulin_distillery,Q280,confirmed,2026-08-17
+111,Lagavulin,Islay,"Islay, Argyll and Bute",United Kingdom of Great Britain and Ireland,Diageo,operational,1816,,https://en.wikipedia.org/wiki/Lagavulin_distillery,Q280,confirmed,2026-08-17
 112,Loch Lomond (Inchmurrin / Inchmoan),Highland,West Dunbartonshire,United Kingdom,,operational,1966,,https://en.wikipedia.org/wiki/Loch_Lomond_distillery,Q982871,confirmed,2026-08-17
 113,Braeval (Braes of Glenlivet),Speyside,Moray,United Kingdom,,operational,1973,,https://en.wikipedia.org/wiki/Braeval_distillery,Q897183,confirmed,2026-08-17
 114,Springbank (Longrow),Campbeltown,Argyll and Bute,United Kingdom,,operational,1828,,https://en.wikipedia.org/wiki/Springbank_%28distillery%29,Q982719,confirmed,2026-08-17
@@ -121,13 +121,13 @@ code,distillery,region,location,country,owner,status,founded,closed,wikipedia,wi
 120,Hakushu,Japan,Yamanashi Prefecture,Japan,,operational,1973,,https://en.wikipedia.org/wiki/Hakushu_distillery,Q3125870,confirmed,2026-08-17
 121,Isle of Arran,Islands,North Ayrshire,United Kingdom,,operational,,,https://en.wikipedia.org/wiki/Isle_of_Arran,Q211873,confirmed,2026-08-17
 122,Loch Lomond (Croftengea),Highland,West Dunbartonshire,United Kingdom,,operational,1966,,https://en.wikipedia.org/wiki/Loch_Lomond_distillery,Q982871,confirmed,2026-08-17
-123,Glengoyne,Highland,Scotland,United Kingdom,Ian Macleod Distillers Limited,operational,1833,,https://en.wikipedia.org/wiki/Glengoyne_distillery,Q982852,confirmed,2026-08-17
+123,Glengoyne,Highland,"Dumgoyne, Stirling",United Kingdom,Ian Macleod Distillers Limited,operational,1833,,https://en.wikipedia.org/wiki/Glengoyne_distillery,Q982852,confirmed,2026-08-17
 124,Miyagikyo,Japan,Aoba-ku,Japan,,operational,1969,,https://en.wikipedia.org/wiki/Miyagikyo_distillery,Q14338929,confirmed,2026-08-17
 125,Glenmorangie,Highland,Highland,United Kingdom,LVMH,operational,1843,,https://en.wikipedia.org/wiki/Glenmorangie_distillery,Q157974,confirmed,2026-08-17
 126,Springbank (Hazelburn),Campbeltown,Argyll and Bute,United Kingdom,,operational,1828,,https://en.wikipedia.org/wiki/Springbank_%28distillery%29,Q982719,confirmed,2026-08-17
 127,Bruichladdich (Port Charlotte),Islay,Argyll and Bute,United Kingdom,,operational,1881,,https://en.wikipedia.org/wiki/Bruichladdich_distillery,Q51908,confirmed,2026-08-17
 128,Penderyn,Wales,Cynon Valley,United Kingdom,,operational,1900,,https://en.wikipedia.org/wiki/Penderyn_distillery,Q3036620,confirmed,2026-08-17
-129,Kilchoman,Islay,,United Kingdom,,operational,2005,,https://en.wikipedia.org/wiki/Kilchoman_distillery,Q277,confirmed,2026-08-17
+129,Kilchoman,Islay,"Islay, Argyll and Bute",United Kingdom,,operational,2005,,https://en.wikipedia.org/wiki/Kilchoman_distillery,Q277,confirmed,2026-08-17
 130,Chichibu,Japan,,Japan,,operational,2004,,https://en.wikipedia.org/wiki/Chichibu_distillery,Q16987975,confirmed,2026-08-17
 131,Hanyu,Japan,,,,closed,,2000,,,unverified,2026-08-17
 132,Karuizawa,Japan,,Japan,,closed,1955,2000,https://en.wikipedia.org/wiki/Karuizawa_distillery,Q13209194,confirmed,2026-08-17
@@ -154,7 +154,7 @@ code,distillery,region,location,country,owner,status,founded,closed,wikipedia,wi
 153,Thy Whisky,Denmark,,,,,,,,,unverified,2026-08-17
 154,Mosgaard Whisky,Denmark,,,,,,,,,unverified,2026-08-17
 155,Milk & Honey Distillery,Israel,Tel Aviv,Israel,,operational,2014,,https://en.wikipedia.org/wiki/The_Milk_%26_Honey_Distillery,Q31197614,confirmed,2026-08-17
-156,Glasgow Distillery,Lowland,,,,,,,,,unverified,2026-08-17
+156,Glasgow Distillery,Lowland,"Hillington, Glasgow",,,,,,,,unverified,2026-08-17
 157,Distillerie de Warenghem,France,,,,,,,,,unverified,2026-08-17
 158,Yuza Distillery,Japan,,,,,,,,,unverified,2026-08-17
 159,Mars Shinshu,Japan,Miyada,Japan,Hombo Shuzo,operational,1985,,https://en.wikipedia.org/wiki/Shinshu_Mars_distillery,Q119756769,confirmed,2026-08-17
@@ -166,7 +166,7 @@ code,distillery,region,location,country,owner,status,founded,closed,wikipedia,wi
 165,Wolfburn (peated),Highland,Highland,United Kingdom,,operational,1821,,https://en.wikipedia.org/wiki/Wolfburn_distillery,Q3741441,confirmed,2026-08-17
 166,Torabhaig Distillery,Islands,Highland,United Kingdom,,operational,2013,,https://en.wikipedia.org/wiki/Torabhaig_distillery,Q105812096,confirmed,2026-08-17
 167,Clydeside Distillery,Lowland,Glasgow City,United Kingdom,,operational,2017,,https://en.wikipedia.org/wiki/Clydeside_Distillery,Q108719335,confirmed,2026-08-17
-168,InchDairnie Distillery (KinGlassie),Lowland,,United Kingdom,,operational,2015,,https://en.wikipedia.org/wiki/Inchdairnie_distillery,Q131735895,confirmed,2026-08-17
+168,InchDairnie Distillery (KinGlassie),Lowland,"Glenrothes, Fife",United Kingdom,,operational,2015,,https://en.wikipedia.org/wiki/Inchdairnie_distillery,Q131735895,confirmed,2026-08-17
 A1,Chateau de Lacaze,France,,,,,,,,,unverified,2026-08-17
 A2,Domaine Laguille,France,,,,,,,,,unverified,2026-08-17
 A3,J. Goudoulin (Veuve Goudoulin),France,,,,,,,,,unverified,2026-08-17
@@ -197,9 +197,9 @@ C9,Robert Audebeau,France,,,,,,,,,unverified,2026-08-17
 CW1,Heaven Hill Distillery,"Kentucky, USA",,United States,,operational,1935,,https://en.wikipedia.org/wiki/Heaven_Hill,Q5694665,confirmed,2026-08-17
 CW2,Balcones,"Texas, USA",,,,,,,,,unverified,2026-08-17
 G1,North British,Lowland,City of Edinburgh,United Kingdom,,operational,1885,,https://en.wikipedia.org/wiki/North_British_distillery,Q1432194,confirmed,2026-08-17
-G2,Carsebridge,Lowland,,,,,,,,,unverified,2026-08-17
-G3,Caledonian,Lowland,,,,,,,,,unverified,2026-08-17
-G4,Cameronbridge,Lowland,Scotland,United Kingdom,,operational,1824,,https://en.wikipedia.org/wiki/Cameronbridge_distillery,Q1028809,confirmed,2026-08-17
+G2,Carsebridge,Lowland,"Alloa, Clackmannanshire",,,,,,,,unverified,2026-08-17
+G3,Caledonian,Lowland,Edinburgh,,,,,,,,unverified,2026-08-17
+G4,Cameronbridge,Lowland,"Windygates, Fife",United Kingdom,,operational,1824,,https://en.wikipedia.org/wiki/Cameronbridge_distillery,Q1028809,confirmed,2026-08-17
 G5,Invergordon,Highland,Highland,United Kingdom,,operational,1959,,https://en.wikipedia.org/wiki/Invergordon_distillery,Q1671709,confirmed,2026-08-17
 G6,Port Dundas,Lowland,Glasgow City,United Kingdom,,operational,,,https://en.wikipedia.org/wiki/Port_Dundas,Q1313145,confirmed,2026-08-17
 G7,Girvan,Lowland,South Ayrshire,United Kingdom,William Grant & Sons,operational,1963,,https://en.wikipedia.org/wiki/Girvan_distillery,Q1527141,confirmed,2026-08-17
@@ -211,10 +211,10 @@ G12,Nikka Coffey Malt,Japan,,,,,,,,,unverified,2026-08-17
 G13,Chita,Japan,Kitahama-machi,Japan,,operational,1973,,https://en.wikipedia.org/wiki/Chita_distillery,Q22130229,confirmed,2026-08-17
 G14,Dumbarton,Lowland,West Dunbartonshire,United Kingdom,,operational,,,https://en.wikipedia.org/wiki/Dumbarton,Q34779,confirmed,2026-08-17
 G15,Loch Lomond (Rhosdhu),Highland,West Dunbartonshire,United Kingdom,,operational,1966,,https://en.wikipedia.org/wiki/Loch_Lomond_distillery,Q982871,confirmed,2026-08-17
-G16,Glasgow Distillery,Lowland,,,,,,,,,unverified,2026-08-17
+G16,Glasgow Distillery,Lowland,"Hillington, Glasgow",,,,,,,,unverified,2026-08-17
 G17,Starlaw,Lowland,West Lothian,United Kingdom,,operational,,,https://en.wikipedia.org/wiki/Starlaw_distillery,Q60754966,confirmed,2026-08-17
-GN1,Glasgow Distillery Company,Lowland,,,,,,,,,unverified,2026-08-17
-GN2,Strathearn Distillers,Highland,,,,,,,,,unverified,2026-08-17
+GN1,Glasgow Distillery Company,Lowland,"Hillington, Glasgow",,,,,,,,unverified,2026-08-17
+GN2,Strathearn Distillers,Highland,"Methven, Perth and Kinross",,,,,,,,unverified,2026-08-17
 GN3,The Borders Distillery,Lowland,Scottish Borders,United Kingdom,,operational,,,https://en.wikipedia.org/wiki/Borders_distillery,Q60762612,confirmed,2026-08-17
 GN4,Boatyard Distillery,Northern Ireland,,,,,,,,,unverified,2026-08-17
 GN5,Glenrinnes,Speyside,Keith,United Kingdom,,operational,,,https://en.wikipedia.org/wiki/Glenrinnes_distillery,Q138299135,confirmed,2026-08-17
