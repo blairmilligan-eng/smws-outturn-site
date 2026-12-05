@@ -55,7 +55,7 @@ function filt(){var raw=(document.getElementById('refq').value||'').trim().toLow
   r.style.display=ok?'':'none';if(ok)hits++;});
  var mo=document.getElementById('refmore');if(!mo)return;mo.innerHTML='';
  if(!w.length)return;
- var cask=raw.match(/([a-z]*\d+\.\d+)/);
+ var cask=raw.match(/(?:^|[\s+])([a-z]*\d+\.\d+)(?=$|\s)/);
  if(cask){mo.innerHTML='<p>Bottle '+lk('/cask/'+cask[1]+'/',cask[1].toUpperCase())+': open its page.</p>';}
  if(hits&&!cask)return;
  (window._nm?Promise.resolve(window._nm):fetch('/names.json').then(function(r){return r.json();}).then(function(j){window._nm=j;return j;})).then(function(j){

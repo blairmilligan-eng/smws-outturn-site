@@ -6,7 +6,7 @@
 <link rel="canonical" href="https://caskcode.co.uk/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="author" content="Blair Milligan">
-<meta name="build" content="20261205T131355Z">
+<meta name="build" content="20261205T132021Z">
 <meta property="og:type" content="website"><meta property="og:title" content="SMWS Distillery Codes: Which Distillery Is Each Number?"><meta property="og:description" content="Look up which distillery is behind any SMWS cask code - distillery, region and Wikipedia links for every number, plus the monthly Outturn. Independent, community-sourced."><meta property="og:url" content="https://caskcode.co.uk/"><meta property="og:image" content="https://caskcode.co.uk/SMWS-WhineLogo.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://caskcode.co.uk/SMWS-WhineLogo.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/oswald-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://cdn11.bigcommerce.com" crossorigin>
@@ -67,7 +67,7 @@ function filt(){var raw=(document.getElementById('refq').value||'').trim().toLow
   r.style.display=ok?'':'none';if(ok)hits++;});
  var mo=document.getElementById('refmore');if(!mo)return;mo.innerHTML='';
  if(!w.length)return;
- var cask=raw.match(/([a-z]*\d+\.\d+)/);
+ var cask=raw.match(/(?:^|[\s+])([a-z]*\d+\.\d+)(?=$|\s)/);
  if(cask){mo.innerHTML='<p>Bottle '+lk('/cask/'+cask[1]+'/',cask[1].toUpperCase())+': open its page.</p>';}
  if(hits&&!cask)return;
  (window._nm?Promise.resolve(window._nm):fetch('/names.json').then(function(r){return r.json();}).then(function(j){window._nm=j;return j;})).then(function(j){
