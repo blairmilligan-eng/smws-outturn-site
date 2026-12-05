@@ -51,11 +51,30 @@ function show(v){var c=document.getElementById('cards'),t=document.getElementByI
  var bc=document.getElementById('bCards'),bt=document.getElementById('bTable');
  if(bc)bc.setAttribute('aria-pressed',v==='cards');if(bt)bt.setAttribute('aria-pressed',v==='table');
  try{sessionStorage.setItem('ccv:'+location.pathname,v);}catch(e){}}
-function filt(){var q=(document.getElementById('refq').value||'').trim().toLowerCase();
- try{history.replaceState(null,'',q?('?q='+encodeURIComponent(q)):location.pathname);}catch(e){}
- document.querySelectorAll('#refbody tr').forEach(function(r){var c=r.getAttribute('data-code'),d=r.getAttribute('data-dist');
-  r.style.display=(!q||c.toLowerCase().indexOf(q)>=0||d.indexOf(q)>=0)?'':'none';});}
-(function(){var m=location.search.match(/[?&]q=([^&]*)/);if(m){var i=document.getElementById('refq');if(i){i.value=decodeURIComponent(m[1]);filt();}}})();
+function lk(u,t){return '<a href='+JSON.stringify(u)+'>'+t+'</a>';}
+function filt(){var raw=(document.getElementById('refq').value||'').trim().toLowerCase();
+ try{history.replaceState(null,'',raw?('?q='+encodeURIComponent(raw)):location.pathname);}catch(e){}
+ // people paste whole searches ("smws noble drop"): drop the filler words, match every word left
+ var w=raw.replace(/[+,]/g,' ').split(/\s+/).filter(function(x){return x&&!/^(smws|scotch|malt|whisky|whiskey|society|the|code|codes|cask|no|number|distillery|bottle)$/.test(x);});
+ var cw=w.map(function(x){var m=x.match(/^([a-z]*\d+)\.\d+$/);return m?m[1]:x;});
+ var hits=0;
+ document.querySelectorAll('#refbody tr').forEach(function(r){var c=(r.getAttribute('data-code')||'').toLowerCase(),t=(r.textContent||'').toLowerCase();
+  var ok=!cw.length||cw.every(function(x){return c.indexOf(x)>=0||t.indexOf(x)>=0;});
+  r.style.display=ok?'':'none';if(ok)hits++;});
+ var mo=document.getElementById('refmore');if(!mo)return;mo.innerHTML='';
+ if(!w.length)return;
+ var cask=raw.match(/([a-z]*\d+\.\d+)/);
+ if(cask){mo.innerHTML='<p>Bottle '+lk('/cask/'+cask[1]+'/',cask[1].toUpperCase())+': open its page.</p>';}
+ if(hits&&!cask)return;
+ (window._nm?Promise.resolve(window._nm):fetch('/names.json').then(function(r){return r.json();}).then(function(j){window._nm=j;return j;})).then(function(j){
+  var cur=(document.getElementById('refq').value||'').trim().toLowerCase();if(cur!==raw)return;
+  var f=j.filter(function(b){var n=b[0].toLowerCase();return w.every(function(x){return n.indexOf(x)>=0;});}).slice(0,12);
+  var h='';
+  if(f.length){h='<p class="refmh">Bottles named &ldquo;'+w.join(' ').replace(/[<&"]/g,'')+'&rdquo;</p><ul class="refml">'+f.map(function(b){
+    return '<li>'+lk('/'+b[2],b[0].replace(/[<&]/g,''))+' <span>'+b[1].replace(/[<&]/g,'')+'</span></li>';}).join('')+'</ul>';}
+  else if(!hits&&!cask){h='<p>No code, distillery or bottle matches &ldquo;'+w.join(' ').replace(/[<&"]/g,'')+'&rdquo;. Try a distillery name or a code like 53.</p>';}
+  mo.innerHTML=(cask?mo.innerHTML:'')+h;}).catch(function(){});}
+(function(){var m=location.search.match(/[?&]q=([^&]*)/);if(m){var i=document.getElementById('refq');if(i){var v=m[1].replace(/\+/g,' ');try{v=decodeURIComponent(v);}catch(e){}i.value=v;filt();}}})();
 function sortT(th,col){var tb=document.getElementById('table').tBodies[0];if(!tb)return;
  var rows=Array.prototype.slice.call(tb.rows);
  var num=th.getAttribute('data-type')==='num';

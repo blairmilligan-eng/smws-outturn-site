@@ -161,6 +161,8 @@ table.tbl td a.tname:hover{text-decoration:underline;}
 table.tbl tr:nth-child(even) td{background:#fafafa;}
 .swatch{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:8px;vertical-align:-1px;border:1px solid rgba(0,0,0,.15);}
 .refhelp{font-family:var(--cond);text-transform:uppercase;letter-spacing:.5px;font-size:12px;color:var(--muted);margin:0 0 8px;}
+.refmore p{margin:4px 0 10px;}.refmh{font-family:var(--cond);text-transform:uppercase;letter-spacing:1px;font-size:13px;color:var(--navy);}
+.refml{list-style:none;padding:0;margin:0 0 18px;}.refml li{padding:6px 0;border-bottom:1px solid var(--rule);}.refml span{color:#666;font-size:14px;margin-left:6px;}
 .refq{width:100%;max-width:440px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--navy);margin:0 0 16px;}
 .tablewrap{overflow-x:auto;}
 .codestats .statnote{font-size:13px;color:#777;margin-top:-6px;}
