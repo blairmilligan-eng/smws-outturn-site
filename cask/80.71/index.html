@@ -45,16 +45,19 @@ function filt(){var raw=(document.getElementById('refq').value||'').trim().toLow
  var mo=document.getElementById('refmore');if(!mo)return;mo.innerHTML='';
  if(!w.length)return;
  var cask=raw.match(/(?:^|[\s+])([a-z]*\d+\.\d+)(?=$|\s)/);
- if(cask){mo.innerHTML='<p>Bottle '+lk('/cask/'+cask[1]+'/',cask[1].toUpperCase())+': open its page.</p>';}
+ 
  if(hits&&!cask)return;
  (window._nm?Promise.resolve(window._nm):fetch('/names.json').then(function(r){return r.json();}).then(function(j){window._nm=j;return j;})).then(function(j){
   var cur=(document.getElementById('refq').value||'').trim().toLowerCase();if(cur!==raw)return;
   var f=j.filter(function(b){var n=b[0].toLowerCase();return w.every(function(x){return n.indexOf(x)>=0;});}).slice(0,12);
   var h='';
-  if(f.length){h='<p class="refmh">Bottles named &ldquo;'+w.join(' ').replace(/[<&"]/g,'')+'&rdquo;</p><ul class="refml">'+f.map(function(b){
+  if(cask){var ck='cask/'+cask[1]+'/';h=j.some(function(b){return b[2]===ck;})
+   ?'<p>Bottle '+lk('/'+ck,cask[1].toUpperCase())+': open its page.</p>'
+   :'<p>No bottle '+cask[1].toUpperCase().replace(/[<&]/g,'')+' in our records yet.</p>';}
+  if(f.length){h+='<p class="refmh">Bottles named &ldquo;'+w.join(' ').replace(/[<&"]/g,'')+'&rdquo;</p><ul class="refml">'+f.map(function(b){
     return '<li>'+lk('/'+b[2],b[0].replace(/[<&]/g,''))+' <span>'+b[1].replace(/[<&]/g,'')+'</span></li>';}).join('')+'</ul>';}
-  else if(!hits&&!cask){h='<p>No code, distillery or bottle matches &ldquo;'+w.join(' ').replace(/[<&"]/g,'')+'&rdquo;. Try a distillery name or a code like 53.</p>';}
-  mo.innerHTML=(cask?mo.innerHTML:'')+h;}).catch(function(){});}
+  else if(!hits&&!cask){h+='<p>No code, distillery or bottle matches &ldquo;'+w.join(' ').replace(/[<&"]/g,'')+'&rdquo;. Try a distillery name or a code like 53.</p>';}
+  mo.innerHTML=h;}).catch(function(){});}
 (function(){var m=location.search.match(/[?&]q=([^&]*)/);if(m){var i=document.getElementById('refq');if(i){var v=m[1].replace(/\+/g,' ');try{v=decodeURIComponent(v);}catch(e){}i.value=v;filt();}}})();
 function sortT(th,col){var tb=document.getElementById('table').tBodies[0];if(!tb)return;
  var rows=Array.prototype.slice.call(tb.rows);
