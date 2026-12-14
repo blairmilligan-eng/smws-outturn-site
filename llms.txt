@@ -10,8 +10,6 @@ An SMWS code like 4.403 means distillery 4 (before the dot) and cask 403 (after 
 
 ## Current Outturn
 
-- Festive Bundle (multi-bottle bundle) - https://smws.com/festive-bundle/
-- 1.311 "Have a rummage" - Glenfarclas (Speyside) - https://smws.com/have-a-rummage/
 - 9.318 "Auld Acquaintances" - Glen Grant (Speyside) - https://smws.com/auld-acquaintances/
 - 19.113 "Fruit of the boom" - Glen Garioch (Highland) - https://smws.com/fruit-of-the-boom/
 - 35.417 "Custard and pear love affair" - Glen Moray (Speyside) - https://smws.com/custard-and-pear-love-affair/
