@@ -20,7 +20,6 @@ An SMWS code like 4.403 means distillery 4 (before the dot) and cask 403 (after 
 - 70.68 "A barber's bittersweet reward" - Balblair (Highland) - https://smws.com/a-barber-s-bittersweet-reward/
 - 76.164 "A singular moreish treat" - Mortlach (Speyside) - https://smws.com/a-singular-moreish-treat/
 - 100.57 "La dolce vita" - Strathmill (Speyside) - https://smws.com/la-dolce-vita/
-- 123.37 "Monkeys swimming in chocolate" - Glengoyne (Highland) - https://smws.com/monkeys-swimming-in-chocolate/
 - 163.5 "All brine and dandy" - Isle of Harris Distillery (Islands) - https://smws.com/all-brine-and-dandy/
 - Batch 46 "Lobster pot" - unknown distillery - https://smws.com/lobster-pot/
 
