@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://caskcode.co.uk/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/codes/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/data/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/distilleries/</loc><lastmod>2026-12-21</lastmod></url>
@@ -170,8 +170,8 @@
   <url><loc>https://caskcode.co.uk/code/109/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/code/110/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/code/111/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/code/112/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/code/112/archive/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://caskcode.co.uk/code/112/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://caskcode.co.uk/code/112/archive/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/code/113/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/code/113/archive/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/code/114/</loc><lastmod>2026-12-21</lastmod></url>
@@ -352,11 +352,11 @@
   <url><loc>https://caskcode.co.uk/region/nicaragua/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/region/panama/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/region/belize/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/outturn/2026-12/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/outturn/2026-12/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/outturn/2026-08/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/outturn/2026-09/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/outturn/2026-10/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/outturn/2026-11/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/outturn/2026-11/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/outturn/2021-04/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/outturn/2021-05/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://caskcode.co.uk/outturn/2022-03/</loc><lastmod>2026-12-21</lastmod></url>
@@ -442,7 +442,7 @@
   <url><loc>https://caskcode.co.uk/cask/121.131/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/163.5/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/1.311/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/1.309/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/1.309/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/1.304/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/1.302/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/1.297/</loc><lastmod>2026-12-21</lastmod></url>
@@ -902,7 +902,7 @@
   <url><loc>https://caskcode.co.uk/cask/48.122/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/48.161/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/53.534/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/53.538/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/53.538/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/53.527/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/53.537/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/53.530/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1041,7 +1041,7 @@
   <url><loc>https://caskcode.co.uk/cask/55.63/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/55.62/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/55.66/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/59.99/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/59.99/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/59.108/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/59.96/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/59.102/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1073,7 +1073,7 @@
   <url><loc>https://caskcode.co.uk/cask/59.64/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/59.79/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/59.90/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/64.176/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/64.176/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/64.173/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/64.177/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/64.171/</loc><lastmod>2026-12-24</lastmod></url>
@@ -1245,7 +1245,7 @@
   <url><loc>https://caskcode.co.uk/cask/78.43/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/78.56/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/80.70/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/80.71/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/80.71/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/80.67/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/80.59/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/80.66/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1286,7 +1286,7 @@
   <url><loc>https://caskcode.co.uk/cask/80.16/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/80.17/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/80.18/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/100.55/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/100.55/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/100.52/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/100.54/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/100.51/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1311,7 +1311,7 @@
   <url><loc>https://caskcode.co.uk/cask/100.50/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/100.25/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/105.62/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/105.58/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/105.58/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/105.61/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/105.57/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/105.59/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1334,7 +1334,7 @@
   <url><loc>https://caskcode.co.uk/cask/105.28/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/105.29/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/112.147/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/112.149/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/112.149/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/112.130/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/112.145/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/112.140/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1385,8 +1385,8 @@
   <url><loc>https://caskcode.co.uk/cask/112.74/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/112.82/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/115.42/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/115.43/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/115.44/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/115.43/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/115.44/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/115.40/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/115.32/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/115.37/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1410,7 +1410,7 @@
   <url><loc>https://caskcode.co.uk/cask/123.37/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/123.36/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/135.80/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/135.84/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/135.84/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/135.83/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/135.78/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/135.69/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1473,7 +1473,7 @@
   <url><loc>https://caskcode.co.uk/cask/163.3/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/163.2/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/163.1/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/121.129/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/121.129/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/121.127/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/121.126/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/121.128/</loc><lastmod>2026-12-24</lastmod></url>
@@ -1521,7 +1521,7 @@
   <url><loc>https://caskcode.co.uk/cask/3.320/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/3.340/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/3.346/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/4.405/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/4.405/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/4.406/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/4.404/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/4.403/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1644,7 +1644,7 @@
   <url><loc>https://caskcode.co.uk/cask/11.40/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/11.60/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/11.76/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/13.115/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/13.115/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/13.110/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/13.114/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/13.109/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1664,7 +1664,7 @@
   <url><loc>https://caskcode.co.uk/cask/13.86/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/13.82/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/13.56/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/18.88/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/18.88/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/18.83/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/18.81/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/18.79/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1721,7 +1721,7 @@
   <url><loc>https://caskcode.co.uk/cask/24.147/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/24.146/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/28.121/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/28.117/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/28.117/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/28.119/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/28.113/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/28.102/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1858,7 +1858,7 @@
   <url><loc>https://caskcode.co.uk/cask/52.34/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/52.36/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/52.37/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/63.122/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/63.122/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/63.120/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/63.118/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/63.105/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1888,7 +1888,7 @@
   <url><loc>https://caskcode.co.uk/cask/63.84/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/63.56/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/63.69/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/73.178/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/73.178/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/73.177/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/73.176/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/73.175/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1932,7 +1932,7 @@
   <url><loc>https://caskcode.co.uk/cask/73.127/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/73.138/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/73.116/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/79.18/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/79.18/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/79.19/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/79.17/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/79.16/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1971,14 +1971,14 @@
   <url><loc>https://caskcode.co.uk/cask/85.98/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/85.94/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/85.69/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/88.35/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/88.35/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/88.33/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/88.31/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/88.27/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/88.26/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/88.25/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/88.23/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/95.118/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/95.118/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/95.117/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/95.111/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/95.115/</loc><lastmod>2026-12-21</lastmod></url>
@@ -2039,7 +2039,7 @@
   <url><loc>https://caskcode.co.uk/cask/96.37/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/96.33/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/96.28/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://caskcode.co.uk/cask/108.79/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://caskcode.co.uk/cask/108.79/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/108.78/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/108.76/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://caskcode.co.uk/cask/108.75/</loc><lastmod>2026-12-21</lastmod></url>
@@ -3255,7 +3255,7 @@
   <url><loc>https://caskcode.co.uk/batch/43/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://caskcode.co.uk/batch/44/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://caskcode.co.uk/batch/45/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://caskcode.co.uk/batch/46/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://caskcode.co.uk/batch/46/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://caskcode.co.uk/batch/12/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://caskcode.co.uk/batch/26/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://caskcode.co.uk/batch/33/</loc><lastmod>2026-12-23</lastmod></url>
