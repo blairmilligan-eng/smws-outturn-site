@@ -15,14 +15,10 @@ An SMWS code like 4.403 means distillery 4 (before the dot) and cask 403 (after 
 - 41.187 "A ruminative state of mind" - Dailuaine (Speyside) - https://smws.com/a-ruminative-state-of-mind/
 - 44.203 "How the other half live" - Craigellachie (Speyside) - https://smws.com/how-the-other-half-live/
 - 55.106 "From humidor haze to summer days" - Royal Brackla (Highland) - https://smws.com/from-humidor-haze-to-summer-days/
-- 59.107 "Red sticky wicket with a cherry on top" - Teaninich (Highland) - https://smws.com/red-sticky-wicket-with-a-cherry-on-top/
 - 64.178 "Let's all go back to the year 2000" - Mannochmore (Speyside) - https://smws.com/let-s-all-go-back-to-the-year-2000/
 - 70.68 "A barber's bittersweet reward" - Balblair (Highland) - https://smws.com/a-barber-s-bittersweet-reward/
 - 76.164 "A singular moreish treat" - Mortlach (Speyside) - https://smws.com/a-singular-moreish-treat/
-- 100.57 "La dolce vita" - Strathmill (Speyside) - https://smws.com/la-dolce-vita/
-- 121.131 "Watch out for the quiet ones" - Isle of Arran (Islands) - https://smws.com/watch-out-for-the-quiet-ones/
 - 163.5 "All brine and dandy" - Isle of Harris Distillery (Islands) - https://smws.com/all-brine-and-dandy/
-- Batch 46 "Lobster pot" - unknown distillery - https://smws.com/lobster-pot/
 
 ## Every SMWS code -> distillery (with page URLs)
 
